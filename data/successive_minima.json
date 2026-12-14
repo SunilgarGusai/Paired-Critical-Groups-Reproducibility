@@ -1,0 +1,4043 @@
+{
+  "graphs": 178,
+  "atlas": 142,
+  "family": 36,
+  "exhaustive_graphs": 148,
+  "cuts": 5622,
+  "pair_checks": 2151,
+  "tree_partitions": 1281,
+  "universal_graphs": 88,
+  "max_n": 25,
+  "rows": [
+    {
+      "name": "atlas_3",
+      "n": 2,
+      "weights": [
+        1
+      ],
+      "pair_checks": 1,
+      "enumerated_cuts": 1,
+      "tree_partitions": 1,
+      "geometry": {
+        "flow_summand_ranks": [],
+        "cut_summand_ranks": [
+          1
+        ],
+        "flow_rank": 0,
+        "cut_rank": 1,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_6",
+      "n": 3,
+      "weights": [
+        1,
+        1
+      ],
+      "pair_checks": 3,
+      "enumerated_cuts": 3,
+      "tree_partitions": 2,
+      "geometry": {
+        "flow_summand_ranks": [],
+        "cut_summand_ranks": [
+          1,
+          1
+        ],
+        "flow_rank": 0,
+        "cut_rank": 2,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_7",
+      "n": 3,
+      "weights": [
+        2,
+        2
+      ],
+      "pair_checks": 3,
+      "enumerated_cuts": 3,
+      "tree_partitions": 2,
+      "geometry": {
+        "flow_summand_ranks": [
+          1
+        ],
+        "cut_summand_ranks": [
+          2
+        ],
+        "flow_rank": 1,
+        "cut_rank": 2,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_13",
+      "n": 4,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": {
+        "flow_summand_ranks": [],
+        "cut_summand_ranks": [
+          1,
+          1,
+          1
+        ],
+        "flow_rank": 0,
+        "cut_rank": 3,
+        "universal": 3
+      }
+    },
+    {
+      "name": "atlas_14",
+      "n": 4,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": null
+    },
+    {
+      "name": "atlas_15",
+      "n": 4,
+      "weights": [
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": {
+        "flow_summand_ranks": [
+          1
+        ],
+        "cut_summand_ranks": [
+          1,
+          2
+        ],
+        "flow_rank": 1,
+        "cut_rank": 3,
+        "universal": 3
+      }
+    },
+    {
+      "name": "atlas_16",
+      "n": 4,
+      "weights": [
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": null
+    },
+    {
+      "name": "atlas_17",
+      "n": 4,
+      "weights": [
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": {
+        "flow_summand_ranks": [
+          2
+        ],
+        "cut_summand_ranks": [
+          3
+        ],
+        "flow_rank": 2,
+        "cut_rank": 3,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_18",
+      "n": 4,
+      "weights": [
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 6,
+      "enumerated_cuts": 7,
+      "tree_partitions": 3,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          3
+        ],
+        "flow_rank": 3,
+        "cut_rank": 3,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_29",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [],
+        "cut_summand_ranks": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "flow_rank": 0,
+        "cut_rank": 4,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_30",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_31",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_34",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          1
+        ],
+        "cut_summand_ranks": [
+          1,
+          1,
+          2
+        ],
+        "flow_rank": 1,
+        "cut_rank": 4,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_35",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_36",
+      "n": 5,
+      "weights": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_37",
+      "n": 5,
+      "weights": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_38",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_40",
+      "n": 5,
+      "weights": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          2
+        ],
+        "cut_summand_ranks": [
+          1,
+          3
+        ],
+        "flow_rank": 2,
+        "cut_rank": 4,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_41",
+      "n": 5,
+      "weights": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_42",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          1,
+          1
+        ],
+        "cut_summand_ranks": [
+          2,
+          2
+        ],
+        "flow_rank": 2,
+        "cut_rank": 4,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_43",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_44",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_45",
+      "n": 5,
+      "weights": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          1,
+          3
+        ],
+        "flow_rank": 3,
+        "cut_rank": 4,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_46",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 3,
+        "cut_rank": 4,
+        "universal": 3
+      }
+    },
+    {
+      "name": "atlas_47",
+      "n": 5,
+      "weights": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 3,
+        "cut_rank": 4,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_48",
+      "n": 5,
+      "weights": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": null
+    },
+    {
+      "name": "atlas_49",
+      "n": 5,
+      "weights": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 4,
+        "cut_rank": 4,
+        "universal": 3
+      }
+    },
+    {
+      "name": "atlas_50",
+      "n": 5,
+      "weights": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 4,
+        "cut_rank": 4,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_51",
+      "n": 5,
+      "weights": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 5,
+        "cut_rank": 4,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_52",
+      "n": 5,
+      "weights": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 10,
+      "enumerated_cuts": 15,
+      "tree_partitions": 4,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          4
+        ],
+        "flow_rank": 6,
+        "cut_rank": 4,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_77",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [],
+        "cut_summand_ranks": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "flow_rank": 0,
+        "cut_rank": 5,
+        "universal": 5
+      }
+    },
+    {
+      "name": "atlas_78",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_79",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_80",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_81",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_83",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_92",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          1
+        ],
+        "cut_summand_ranks": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "flow_rank": 1,
+        "cut_rank": 5,
+        "universal": 5
+      }
+    },
+    {
+      "name": "atlas_93",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_94",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_95",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_96",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_97",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_98",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_99",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_100",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_102",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_103",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_104",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_105",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_111",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          2
+        ],
+        "cut_summand_ranks": [
+          1,
+          1,
+          3
+        ],
+        "flow_rank": 2,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_112",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_113",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_114",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_115",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_117",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          1,
+          1
+        ],
+        "cut_summand_ranks": [
+          1,
+          2,
+          2
+        ],
+        "flow_rank": 2,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_118",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_119",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_120",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_121",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_122",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_123",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_124",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_125",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_126",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_127",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_128",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_129",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_130",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_133",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          1,
+          1,
+          3
+        ],
+        "flow_rank": 3,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_134",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_135",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 3,
+        "cut_rank": 5,
+        "universal": 2
+      }
+    },
+    {
+      "name": "atlas_136",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          3
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 3,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_137",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_138",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_139",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_140",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_141",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_142",
+      "n": 6,
+      "weights": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_143",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_144",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          1,
+          2
+        ],
+        "cut_summand_ranks": [
+          2,
+          3
+        ],
+        "flow_rank": 3,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_145",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_146",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_147",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_148",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_149",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_150",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_151",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_152",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_153",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_154",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_156",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 2
+      }
+    },
+    {
+      "name": "atlas_157",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_158",
+      "n": 6,
+      "weights": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_159",
+      "n": 6,
+      "weights": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_160",
+      "n": 6,
+      "weights": [
+        1,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_161",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_162",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_163",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_164",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          4
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_165",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          1,
+          3
+        ],
+        "cut_summand_ranks": [
+          2,
+          3
+        ],
+        "flow_rank": 4,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_166",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_167",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_168",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_169",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_170",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_171",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_172",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_173",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_174",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_175",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_177",
+      "n": 6,
+      "weights": [
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_178",
+      "n": 6,
+      "weights": [
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_179",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        3,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_180",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_181",
+      "n": 6,
+      "weights": [
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_182",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 2
+      }
+    },
+    {
+      "name": "atlas_183",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_184",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_185",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_186",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_187",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          5
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 5,
+        "cut_rank": 5,
+        "universal": 5
+      }
+    },
+    {
+      "name": "atlas_188",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_189",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_190",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_191",
+      "n": 6,
+      "weights": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          1,
+          4
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_192",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        3,
+        4,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_193",
+      "n": 6,
+      "weights": [
+        2,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_194",
+      "n": 6,
+      "weights": [
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_195",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_196",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_197",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          6
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 6,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_198",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_199",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_200",
+      "n": 6,
+      "weights": [
+        2,
+        4,
+        4,
+        4,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          7
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 7,
+        "cut_rank": 5,
+        "universal": 3
+      }
+    },
+    {
+      "name": "atlas_201",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        3,
+        5,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          7
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 7,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_202",
+      "n": 6,
+      "weights": [
+        3,
+        3,
+        4,
+        4,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          7
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 7,
+        "cut_rank": 5,
+        "universal": 4
+      }
+    },
+    {
+      "name": "atlas_203",
+      "n": 6,
+      "weights": [
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          7
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 7,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_204",
+      "n": 6,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": null
+    },
+    {
+      "name": "atlas_205",
+      "n": 6,
+      "weights": [
+        3,
+        4,
+        4,
+        5,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          8
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 8,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_206",
+      "n": 6,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          8
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 8,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "atlas_207",
+      "n": 6,
+      "weights": [
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          9
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 9,
+        "cut_rank": 5,
+        "universal": 1
+      }
+    },
+    {
+      "name": "atlas_208",
+      "n": 6,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "pair_checks": 15,
+      "enumerated_cuts": 31,
+      "tree_partitions": 5,
+      "geometry": {
+        "flow_summand_ranks": [
+          10
+        ],
+        "cut_summand_ranks": [
+          5
+        ],
+        "flow_rank": 10,
+        "cut_rank": 5,
+        "universal": 0
+      }
+    },
+    {
+      "name": "family_1_1_0",
+      "n": 8,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 28,
+      "enumerated_cuts": 127,
+      "tree_partitions": 7,
+      "geometry": {
+        "flow_summand_ranks": [
+          3,
+          3
+        ],
+        "cut_summand_ranks": [
+          3,
+          4
+        ],
+        "flow_rank": 6,
+        "cut_rank": 7,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_1_1",
+      "n": 8,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4
+      ],
+      "pair_checks": 28,
+      "enumerated_cuts": 127,
+      "tree_partitions": 7,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          4
+        ],
+        "flow_rank": 6,
+        "cut_rank": 7,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_2_0",
+      "n": 9,
+      "weights": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        8
+      ],
+      "pair_checks": 36,
+      "enumerated_cuts": 255,
+      "tree_partitions": 8,
+      "geometry": {
+        "flow_summand_ranks": [
+          13
+        ],
+        "cut_summand_ranks": [
+          8
+        ],
+        "flow_rank": 13,
+        "cut_rank": 8,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_2_1",
+      "n": 9,
+      "weights": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        8
+      ],
+      "pair_checks": 36,
+      "enumerated_cuts": 255,
+      "tree_partitions": 8,
+      "geometry": {
+        "flow_summand_ranks": [
+          13
+        ],
+        "cut_summand_ranks": [
+          8
+        ],
+        "flow_rank": 13,
+        "cut_rank": 8,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_3_0",
+      "n": 10,
+      "weights": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        9,
+        9
+      ],
+      "pair_checks": 45,
+      "enumerated_cuts": 511,
+      "tree_partitions": 9,
+      "geometry": {
+        "flow_summand_ranks": [
+          21
+        ],
+        "cut_summand_ranks": [
+          9
+        ],
+        "flow_rank": 21,
+        "cut_rank": 9,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_3_1",
+      "n": 10,
+      "weights": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        9,
+        9
+      ],
+      "pair_checks": 45,
+      "enumerated_cuts": 511,
+      "tree_partitions": 9,
+      "geometry": {
+        "flow_summand_ranks": [
+          21
+        ],
+        "cut_summand_ranks": [
+          9
+        ],
+        "flow_rank": 21,
+        "cut_rank": 9,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_4_0",
+      "n": 11,
+      "weights": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        10,
+        10,
+        10
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 10,
+      "geometry": {
+        "flow_summand_ranks": [
+          30
+        ],
+        "cut_summand_ranks": [
+          10
+        ],
+        "flow_rank": 30,
+        "cut_rank": 10,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_1_4_1",
+      "n": 11,
+      "weights": [
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        10,
+        10,
+        10
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 10,
+      "geometry": {
+        "flow_summand_ranks": [
+          30
+        ],
+        "cut_summand_ranks": [
+          10
+        ],
+        "flow_rank": 30,
+        "cut_rank": 10,
+        "universal": 7
+      }
+    },
+    {
+      "name": "family_2_1_0",
+      "n": 15,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 14,
+      "geometry": {
+        "flow_summand_ranks": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "flow_rank": 12,
+        "cut_rank": 14,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_1_1",
+      "n": 15,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 14,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          3,
+          3,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "flow_rank": 12,
+        "cut_rank": 14,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_1_2",
+      "n": 15,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 14,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          2,
+          4,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          4,
+          4
+        ],
+        "flow_rank": 12,
+        "cut_rank": 14,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_2_0",
+      "n": 16,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        15
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 15,
+      "geometry": {
+        "flow_summand_ranks": [
+          26
+        ],
+        "cut_summand_ranks": [
+          15
+        ],
+        "flow_rank": 26,
+        "cut_rank": 15,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_2_1",
+      "n": 16,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        15
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 15,
+      "geometry": {
+        "flow_summand_ranks": [
+          26
+        ],
+        "cut_summand_ranks": [
+          15
+        ],
+        "flow_rank": 26,
+        "cut_rank": 15,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_2_2",
+      "n": 16,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        15
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 15,
+      "geometry": {
+        "flow_summand_ranks": [
+          26
+        ],
+        "cut_summand_ranks": [
+          15
+        ],
+        "flow_rank": 26,
+        "cut_rank": 15,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_3_0",
+      "n": 17,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        16,
+        16
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 16,
+      "geometry": {
+        "flow_summand_ranks": [
+          41
+        ],
+        "cut_summand_ranks": [
+          16
+        ],
+        "flow_rank": 41,
+        "cut_rank": 16,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_3_1",
+      "n": 17,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        16,
+        16
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 16,
+      "geometry": {
+        "flow_summand_ranks": [
+          41
+        ],
+        "cut_summand_ranks": [
+          16
+        ],
+        "flow_rank": 41,
+        "cut_rank": 16,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_3_2",
+      "n": 17,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        16,
+        16
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 16,
+      "geometry": {
+        "flow_summand_ranks": [
+          41
+        ],
+        "cut_summand_ranks": [
+          16
+        ],
+        "flow_rank": 41,
+        "cut_rank": 16,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_4_0",
+      "n": 18,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        17,
+        17,
+        17
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 17,
+      "geometry": {
+        "flow_summand_ranks": [
+          57
+        ],
+        "cut_summand_ranks": [
+          17
+        ],
+        "flow_rank": 57,
+        "cut_rank": 17,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_4_1",
+      "n": 18,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        17,
+        17,
+        17
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 17,
+      "geometry": {
+        "flow_summand_ranks": [
+          57
+        ],
+        "cut_summand_ranks": [
+          17
+        ],
+        "flow_rank": 57,
+        "cut_rank": 17,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_2_4_2",
+      "n": 18,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        17,
+        17,
+        17
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 17,
+      "geometry": {
+        "flow_summand_ranks": [
+          57
+        ],
+        "cut_summand_ranks": [
+          17
+        ],
+        "flow_rank": 57,
+        "cut_rank": 17,
+        "universal": 14
+      }
+    },
+    {
+      "name": "family_3_1_0",
+      "n": 22,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 21,
+      "geometry": {
+        "flow_summand_ranks": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "flow_rank": 18,
+        "cut_rank": 21,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_1_1",
+      "n": 22,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 21,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "flow_rank": 18,
+        "cut_rank": 21,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_1_2",
+      "n": 22,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 21,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "flow_rank": 18,
+        "cut_rank": 21,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_1_3",
+      "n": 22,
+      "weights": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 21,
+      "geometry": {
+        "flow_summand_ranks": [
+          2,
+          2,
+          2,
+          4,
+          4,
+          4
+        ],
+        "cut_summand_ranks": [
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "flow_rank": 18,
+        "cut_rank": 21,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_2_0",
+      "n": 23,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        22
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 22,
+      "geometry": {
+        "flow_summand_ranks": [
+          39
+        ],
+        "cut_summand_ranks": [
+          22
+        ],
+        "flow_rank": 39,
+        "cut_rank": 22,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_2_1",
+      "n": 23,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        22
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 22,
+      "geometry": {
+        "flow_summand_ranks": [
+          39
+        ],
+        "cut_summand_ranks": [
+          22
+        ],
+        "flow_rank": 39,
+        "cut_rank": 22,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_2_2",
+      "n": 23,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        22
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 22,
+      "geometry": {
+        "flow_summand_ranks": [
+          39
+        ],
+        "cut_summand_ranks": [
+          22
+        ],
+        "flow_rank": 39,
+        "cut_rank": 22,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_2_3",
+      "n": 23,
+      "weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        22
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 22,
+      "geometry": {
+        "flow_summand_ranks": [
+          39
+        ],
+        "cut_summand_ranks": [
+          22
+        ],
+        "flow_rank": 39,
+        "cut_rank": 22,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_3_0",
+      "n": 24,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        23,
+        23
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 23,
+      "geometry": {
+        "flow_summand_ranks": [
+          61
+        ],
+        "cut_summand_ranks": [
+          23
+        ],
+        "flow_rank": 61,
+        "cut_rank": 23,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_3_1",
+      "n": 24,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        23,
+        23
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 23,
+      "geometry": {
+        "flow_summand_ranks": [
+          61
+        ],
+        "cut_summand_ranks": [
+          23
+        ],
+        "flow_rank": 61,
+        "cut_rank": 23,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_3_2",
+      "n": 24,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        23,
+        23
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 23,
+      "geometry": {
+        "flow_summand_ranks": [
+          61
+        ],
+        "cut_summand_ranks": [
+          23
+        ],
+        "flow_rank": 61,
+        "cut_rank": 23,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_3_3",
+      "n": 24,
+      "weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        23,
+        23
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 23,
+      "geometry": {
+        "flow_summand_ranks": [
+          61
+        ],
+        "cut_summand_ranks": [
+          23
+        ],
+        "flow_rank": 61,
+        "cut_rank": 23,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_4_0",
+      "n": 25,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        24,
+        24,
+        24
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 24,
+      "geometry": {
+        "flow_summand_ranks": [
+          84
+        ],
+        "cut_summand_ranks": [
+          24
+        ],
+        "flow_rank": 84,
+        "cut_rank": 24,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_4_1",
+      "n": 25,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        24,
+        24,
+        24
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 24,
+      "geometry": {
+        "flow_summand_ranks": [
+          84
+        ],
+        "cut_summand_ranks": [
+          24
+        ],
+        "flow_rank": 84,
+        "cut_rank": 24,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_4_2",
+      "n": 25,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        24,
+        24,
+        24
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 24,
+      "geometry": {
+        "flow_summand_ranks": [
+          84
+        ],
+        "cut_summand_ranks": [
+          24
+        ],
+        "flow_rank": 84,
+        "cut_rank": 24,
+        "universal": 21
+      }
+    },
+    {
+      "name": "family_3_4_3",
+      "n": 25,
+      "weights": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        24,
+        24,
+        24
+      ],
+      "pair_checks": 0,
+      "enumerated_cuts": 0,
+      "tree_partitions": 24,
+      "geometry": {
+        "flow_summand_ranks": [
+          84
+        ],
+        "cut_summand_ranks": [
+          24
+        ],
+        "flow_rank": 84,
+        "cut_rank": 24,
+        "universal": 21
+      }
+    }
+  ]
+}

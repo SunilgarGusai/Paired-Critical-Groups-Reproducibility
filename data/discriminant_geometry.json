@@ -1,0 +1,1428 @@
+{
+  "graphs": 154,
+  "atlas": 142,
+  "family": 12,
+  "flow_tests": 1232,
+  "cut_tests": 1232,
+  "flow_parts": 7692,
+  "cut_parts": 9463,
+  "threshold_graphs": 9,
+  "threshold_vectors": 2640,
+  "max_n": 16,
+  "rows": [
+    {
+      "name": "atlas_3",
+      "n": 2,
+      "m": 1,
+      "flow_rank": 0,
+      "cut_rank": 1,
+      "det": 1
+    },
+    {
+      "name": "atlas_6",
+      "n": 3,
+      "m": 2,
+      "flow_rank": 0,
+      "cut_rank": 2,
+      "det": 1
+    },
+    {
+      "name": "atlas_7",
+      "n": 3,
+      "m": 3,
+      "flow_rank": 1,
+      "cut_rank": 2,
+      "det": 3
+    },
+    {
+      "name": "atlas_13",
+      "n": 4,
+      "m": 3,
+      "flow_rank": 0,
+      "cut_rank": 3,
+      "det": 1
+    },
+    {
+      "name": "atlas_14",
+      "n": 4,
+      "m": 3,
+      "flow_rank": 0,
+      "cut_rank": 3,
+      "det": 1
+    },
+    {
+      "name": "atlas_15",
+      "n": 4,
+      "m": 4,
+      "flow_rank": 1,
+      "cut_rank": 3,
+      "det": 3
+    },
+    {
+      "name": "atlas_16",
+      "n": 4,
+      "m": 4,
+      "flow_rank": 1,
+      "cut_rank": 3,
+      "det": 4
+    },
+    {
+      "name": "atlas_17",
+      "n": 4,
+      "m": 5,
+      "flow_rank": 2,
+      "cut_rank": 3,
+      "det": 8
+    },
+    {
+      "name": "atlas_18",
+      "n": 4,
+      "m": 6,
+      "flow_rank": 3,
+      "cut_rank": 3,
+      "det": 16
+    },
+    {
+      "name": "atlas_29",
+      "n": 5,
+      "m": 4,
+      "flow_rank": 0,
+      "cut_rank": 4,
+      "det": 1
+    },
+    {
+      "name": "atlas_30",
+      "n": 5,
+      "m": 4,
+      "flow_rank": 0,
+      "cut_rank": 4,
+      "det": 1
+    },
+    {
+      "name": "atlas_31",
+      "n": 5,
+      "m": 4,
+      "flow_rank": 0,
+      "cut_rank": 4,
+      "det": 1
+    },
+    {
+      "name": "atlas_34",
+      "n": 5,
+      "m": 5,
+      "flow_rank": 1,
+      "cut_rank": 4,
+      "det": 3
+    },
+    {
+      "name": "atlas_35",
+      "n": 5,
+      "m": 5,
+      "flow_rank": 1,
+      "cut_rank": 4,
+      "det": 3
+    },
+    {
+      "name": "atlas_36",
+      "n": 5,
+      "m": 5,
+      "flow_rank": 1,
+      "cut_rank": 4,
+      "det": 3
+    },
+    {
+      "name": "atlas_37",
+      "n": 5,
+      "m": 5,
+      "flow_rank": 1,
+      "cut_rank": 4,
+      "det": 4
+    },
+    {
+      "name": "atlas_38",
+      "n": 5,
+      "m": 5,
+      "flow_rank": 1,
+      "cut_rank": 4,
+      "det": 5
+    },
+    {
+      "name": "atlas_40",
+      "n": 5,
+      "m": 6,
+      "flow_rank": 2,
+      "cut_rank": 4,
+      "det": 8
+    },
+    {
+      "name": "atlas_41",
+      "n": 5,
+      "m": 6,
+      "flow_rank": 2,
+      "cut_rank": 4,
+      "det": 8
+    },
+    {
+      "name": "atlas_42",
+      "n": 5,
+      "m": 6,
+      "flow_rank": 2,
+      "cut_rank": 4,
+      "det": 9
+    },
+    {
+      "name": "atlas_43",
+      "n": 5,
+      "m": 6,
+      "flow_rank": 2,
+      "cut_rank": 4,
+      "det": 11
+    },
+    {
+      "name": "atlas_44",
+      "n": 5,
+      "m": 6,
+      "flow_rank": 2,
+      "cut_rank": 4,
+      "det": 12
+    },
+    {
+      "name": "atlas_45",
+      "n": 5,
+      "m": 7,
+      "flow_rank": 3,
+      "cut_rank": 4,
+      "det": 16
+    },
+    {
+      "name": "atlas_46",
+      "n": 5,
+      "m": 7,
+      "flow_rank": 3,
+      "cut_rank": 4,
+      "det": 20
+    },
+    {
+      "name": "atlas_47",
+      "n": 5,
+      "m": 7,
+      "flow_rank": 3,
+      "cut_rank": 4,
+      "det": 21
+    },
+    {
+      "name": "atlas_48",
+      "n": 5,
+      "m": 7,
+      "flow_rank": 3,
+      "cut_rank": 4,
+      "det": 24
+    },
+    {
+      "name": "atlas_49",
+      "n": 5,
+      "m": 8,
+      "flow_rank": 4,
+      "cut_rank": 4,
+      "det": 40
+    },
+    {
+      "name": "atlas_50",
+      "n": 5,
+      "m": 8,
+      "flow_rank": 4,
+      "cut_rank": 4,
+      "det": 45
+    },
+    {
+      "name": "atlas_51",
+      "n": 5,
+      "m": 9,
+      "flow_rank": 5,
+      "cut_rank": 4,
+      "det": 75
+    },
+    {
+      "name": "atlas_52",
+      "n": 5,
+      "m": 10,
+      "flow_rank": 6,
+      "cut_rank": 4,
+      "det": 125
+    },
+    {
+      "name": "atlas_77",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_78",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_79",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_80",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_81",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_83",
+      "n": 6,
+      "m": 5,
+      "flow_rank": 0,
+      "cut_rank": 5,
+      "det": 1
+    },
+    {
+      "name": "atlas_92",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_93",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_94",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_95",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_96",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 4
+    },
+    {
+      "name": "atlas_97",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_98",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 4
+    },
+    {
+      "name": "atlas_99",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 4
+    },
+    {
+      "name": "atlas_100",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_102",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 3
+    },
+    {
+      "name": "atlas_103",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 4
+    },
+    {
+      "name": "atlas_104",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 5
+    },
+    {
+      "name": "atlas_105",
+      "n": 6,
+      "m": 6,
+      "flow_rank": 1,
+      "cut_rank": 5,
+      "det": 6
+    },
+    {
+      "name": "atlas_111",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_112",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_113",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_114",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_115",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_117",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 9
+    },
+    {
+      "name": "atlas_118",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 11
+    },
+    {
+      "name": "atlas_119",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 9
+    },
+    {
+      "name": "atlas_120",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_121",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 12
+    },
+    {
+      "name": "atlas_122",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 11
+    },
+    {
+      "name": "atlas_123",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 8
+    },
+    {
+      "name": "atlas_124",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 11
+    },
+    {
+      "name": "atlas_125",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 12
+    },
+    {
+      "name": "atlas_126",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 12
+    },
+    {
+      "name": "atlas_127",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 14
+    },
+    {
+      "name": "atlas_128",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 15
+    },
+    {
+      "name": "atlas_129",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 16
+    },
+    {
+      "name": "atlas_130",
+      "n": 6,
+      "m": 7,
+      "flow_rank": 2,
+      "cut_rank": 5,
+      "det": 9
+    },
+    {
+      "name": "atlas_133",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 16
+    },
+    {
+      "name": "atlas_134",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 16
+    },
+    {
+      "name": "atlas_135",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 20
+    },
+    {
+      "name": "atlas_136",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 21
+    },
+    {
+      "name": "atlas_137",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 21
+    },
+    {
+      "name": "atlas_138",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 20
+    },
+    {
+      "name": "atlas_139",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 21
+    },
+    {
+      "name": "atlas_140",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 24
+    },
+    {
+      "name": "atlas_141",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 24
+    },
+    {
+      "name": "atlas_142",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 16
+    },
+    {
+      "name": "atlas_143",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 24
+    },
+    {
+      "name": "atlas_144",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 24
+    },
+    {
+      "name": "atlas_145",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 28
+    },
+    {
+      "name": "atlas_146",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 32
+    },
+    {
+      "name": "atlas_147",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 29
+    },
+    {
+      "name": "atlas_148",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 30
+    },
+    {
+      "name": "atlas_149",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 32
+    },
+    {
+      "name": "atlas_150",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 24
+    },
+    {
+      "name": "atlas_151",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 35
+    },
+    {
+      "name": "atlas_152",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 30
+    },
+    {
+      "name": "atlas_153",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 32
+    },
+    {
+      "name": "atlas_154",
+      "n": 6,
+      "m": 8,
+      "flow_rank": 3,
+      "cut_rank": 5,
+      "det": 36
+    },
+    {
+      "name": "atlas_156",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 40
+    },
+    {
+      "name": "atlas_157",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 40
+    },
+    {
+      "name": "atlas_158",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 45
+    },
+    {
+      "name": "atlas_159",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 45
+    },
+    {
+      "name": "atlas_160",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 40
+    },
+    {
+      "name": "atlas_161",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 48
+    },
+    {
+      "name": "atlas_162",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 52
+    },
+    {
+      "name": "atlas_163",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 54
+    },
+    {
+      "name": "atlas_164",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 55
+    },
+    {
+      "name": "atlas_165",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 48
+    },
+    {
+      "name": "atlas_166",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 61
+    },
+    {
+      "name": "atlas_167",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 55
+    },
+    {
+      "name": "atlas_168",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 60
+    },
+    {
+      "name": "atlas_169",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 56
+    },
+    {
+      "name": "atlas_170",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 64
+    },
+    {
+      "name": "atlas_171",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 66
+    },
+    {
+      "name": "atlas_172",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 64
+    },
+    {
+      "name": "atlas_173",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 69
+    },
+    {
+      "name": "atlas_174",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 75
+    },
+    {
+      "name": "atlas_175",
+      "n": 6,
+      "m": 9,
+      "flow_rank": 4,
+      "cut_rank": 5,
+      "det": 81
+    },
+    {
+      "name": "atlas_177",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 75
+    },
+    {
+      "name": "atlas_178",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 75
+    },
+    {
+      "name": "atlas_179",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 96
+    },
+    {
+      "name": "atlas_180",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 99
+    },
+    {
+      "name": "atlas_181",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 100
+    },
+    {
+      "name": "atlas_182",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 111
+    },
+    {
+      "name": "atlas_183",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 104
+    },
+    {
+      "name": "atlas_184",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 114
+    },
+    {
+      "name": "atlas_185",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 115
+    },
+    {
+      "name": "atlas_186",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 120
+    },
+    {
+      "name": "atlas_187",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 121
+    },
+    {
+      "name": "atlas_188",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 130
+    },
+    {
+      "name": "atlas_189",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 135
+    },
+    {
+      "name": "atlas_190",
+      "n": 6,
+      "m": 10,
+      "flow_rank": 5,
+      "cut_rank": 5,
+      "det": 128
+    },
+    {
+      "name": "atlas_191",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 125
+    },
+    {
+      "name": "atlas_192",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 180
+    },
+    {
+      "name": "atlas_193",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 185
+    },
+    {
+      "name": "atlas_194",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 200
+    },
+    {
+      "name": "atlas_195",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 192
+    },
+    {
+      "name": "atlas_196",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 209
+    },
+    {
+      "name": "atlas_197",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 216
+    },
+    {
+      "name": "atlas_198",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 224
+    },
+    {
+      "name": "atlas_199",
+      "n": 6,
+      "m": 11,
+      "flow_rank": 6,
+      "cut_rank": 5,
+      "det": 225
+    },
+    {
+      "name": "atlas_200",
+      "n": 6,
+      "m": 12,
+      "flow_rank": 7,
+      "cut_rank": 5,
+      "det": 300
+    },
+    {
+      "name": "atlas_201",
+      "n": 6,
+      "m": 12,
+      "flow_rank": 7,
+      "cut_rank": 5,
+      "det": 324
+    },
+    {
+      "name": "atlas_202",
+      "n": 6,
+      "m": 12,
+      "flow_rank": 7,
+      "cut_rank": 5,
+      "det": 336
+    },
+    {
+      "name": "atlas_203",
+      "n": 6,
+      "m": 12,
+      "flow_rank": 7,
+      "cut_rank": 5,
+      "det": 360
+    },
+    {
+      "name": "atlas_204",
+      "n": 6,
+      "m": 12,
+      "flow_rank": 7,
+      "cut_rank": 5,
+      "det": 384
+    },
+    {
+      "name": "atlas_205",
+      "n": 6,
+      "m": 13,
+      "flow_rank": 8,
+      "cut_rank": 5,
+      "det": 540
+    },
+    {
+      "name": "atlas_206",
+      "n": 6,
+      "m": 13,
+      "flow_rank": 8,
+      "cut_rank": 5,
+      "det": 576
+    },
+    {
+      "name": "atlas_207",
+      "n": 6,
+      "m": 14,
+      "flow_rank": 9,
+      "cut_rank": 5,
+      "det": 864
+    },
+    {
+      "name": "atlas_208",
+      "n": 6,
+      "m": 15,
+      "flow_rank": 10,
+      "cut_rank": 5,
+      "det": 1296
+    },
+    {
+      "name": "family_1_1_0",
+      "n": 8,
+      "m": 13,
+      "flow_rank": 6,
+      "cut_rank": 7,
+      "det": 320
+    },
+    {
+      "name": "family_1_1_1",
+      "n": 8,
+      "m": 13,
+      "flow_rank": 6,
+      "cut_rank": 7,
+      "det": 320
+    },
+    {
+      "name": "family_1_2_0",
+      "n": 9,
+      "m": 21,
+      "flow_rank": 13,
+      "cut_rank": 8,
+      "det": 24300
+    },
+    {
+      "name": "family_1_2_1",
+      "n": 9,
+      "m": 21,
+      "flow_rank": 13,
+      "cut_rank": 8,
+      "det": 24300
+    },
+    {
+      "name": "family_1_3_0",
+      "n": 10,
+      "m": 30,
+      "flow_rank": 21,
+      "cut_rank": 9,
+      "det": 1209600
+    },
+    {
+      "name": "family_1_3_1",
+      "n": 10,
+      "m": 30,
+      "flow_rank": 21,
+      "cut_rank": 9,
+      "det": 1209600
+    },
+    {
+      "name": "family_2_1_0",
+      "n": 15,
+      "m": 26,
+      "flow_rank": 12,
+      "cut_rank": 14,
+      "det": 102400
+    },
+    {
+      "name": "family_2_1_1",
+      "n": 15,
+      "m": 26,
+      "flow_rank": 12,
+      "cut_rank": 14,
+      "det": 102400
+    },
+    {
+      "name": "family_2_1_2",
+      "n": 15,
+      "m": 26,
+      "flow_rank": 12,
+      "cut_rank": 14,
+      "det": 102400
+    },
+    {
+      "name": "family_2_2_0",
+      "n": 16,
+      "m": 41,
+      "flow_rank": 26,
+      "cut_rank": 15,
+      "det": 233280000
+    },
+    {
+      "name": "family_2_2_1",
+      "n": 16,
+      "m": 41,
+      "flow_rank": 26,
+      "cut_rank": 15,
+      "det": 233280000
+    },
+    {
+      "name": "family_2_2_2",
+      "n": 16,
+      "m": 41,
+      "flow_rank": 26,
+      "cut_rank": 15,
+      "det": 233280000
+    }
+  ],
+  "thresholds": [
+    {
+      "name": "atlas_3",
+      "enumerated": 4,
+      "flow_rank_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut_rank_threshold": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "atlas_6",
+      "enumerated": 20,
+      "flow_rank_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut_rank_threshold": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "atlas_7",
+      "enumerated": 80,
+      "flow_rank_threshold": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cut_rank_threshold": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "atlas_13",
+      "enumerated": 80,
+      "flow_rank_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut_rank_threshold": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "atlas_14",
+      "enumerated": 80,
+      "flow_rank_threshold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut_rank_threshold": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "atlas_15",
+      "enumerated": 232,
+      "flow_rank_threshold": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cut_rank_threshold": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "atlas_16",
+      "enumerated": 232,
+      "flow_rank_threshold": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "cut_rank_threshold": [
+        0,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "atlas_17",
+      "enumerated": 572,
+      "flow_rank_threshold": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "cut_rank_threshold": [
+        0,
+        2,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "atlas_18",
+      "enumerated": 1340,
+      "flow_rank_threshold": [
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "cut_rank_threshold": [
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}
