@@ -38,3 +38,14 @@ The graph instances are generated from explicit finite constructions. OpenAI Cha
 ## Citation
 
 Refer to the manuscript title above and the repository revision consulted. Publication details and authorship metadata will be supplied when confirmed.
+
+
+## Extended verification companion
+
+The following curated archives extend the earlier public snapshot. Extract each archive into its own writable folder and follow the included README. Every archive contains a SHA-256 manifest. Finite checks and computational replay supplement, rather than replace, independent mathematical review. The original repository revision remains available.
+
+| Evidence archive | Scientific scope | Main verification command |
+|---|---|---|
+| [exact-mathematical-checks.zip](reproducibility/exact-mathematical-checks.zip) | Integer-map, parity and geometry checks | python verify.py |
+
+No manuscript drafts or private working materials are distributed. The archives contain only research-facing data and verification programs. No acceptance or independent priority clearance is asserted.
